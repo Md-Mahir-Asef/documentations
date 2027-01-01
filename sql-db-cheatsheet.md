@@ -1,6 +1,8 @@
 ## Interview Questions
-1. You have a `users` table and a `quiz_attempts` table. Write an SQL query to find the top 5 users by average score, counting only those with at least 3 attempts.<br>
-==>
+1. You have a `users` table and a `quiz_attempts` table. Write an SQL query to find the top 5 users by average score, counting only those with at least 3 attempts.
+
+Answer:
+
 ```sql
 SELECT u.user_id, AVG(q.score) AS avg_score
 FROM users u
@@ -11,8 +13,10 @@ ORDER BY avg_score DESC
 LIMIT 5;
 ```
 
-2. How would you rename a column that the live application is using?<br>
-==>
+2. How would you rename a column that the live application is using?
+
+Answer:
+
 I would use the following step-by-step process.
 - Add the new column.
 - Write to both columns, then copy the old data across.
