@@ -1,7 +1,22 @@
-## Interview Questions
+## SQL and Database Interview Questions
 1. You have a `users` table and a `quiz_attempts` table. Write an SQL query to find the top 5 users by average score, counting only those with at least 3 attempts.
 
 Answer:
+
+I'm assuming that I have a `users` table and a `quiz_attempts` table in the database, and they have the following fields.
+
+```mermaid
+erDiagram
+    USER {
+        int user_id
+        int[] attempted_quizes
+    }
+    QuizAttempts {
+        int attempt_id
+        int user_id
+        int score
+    }
+```
 
 ```sql
 SELECT u.user_id, AVG(q.score) AS avg_score
