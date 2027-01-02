@@ -28,6 +28,10 @@ ORDER BY avg_score DESC
 LIMIT 5;
 ```
 
+GROUP BY groups the rows by user_id and applies the aggregate function (AVG) to them.
+
+HAVING is the WHERE clause for GROUP BY.
+
 2. How would you rename a column that the live application is using?
 
 Answer:
